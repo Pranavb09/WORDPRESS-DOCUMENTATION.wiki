@@ -3,7 +3,7 @@ You need to head over to the WordPress.com website to start your blogging journe
 
 # Table of Content
 
-1. [Signup on Wordpress.com](#Signup-on-Wordpress.com)
+1. [Signup on Wordpresscom](#Signup-on-Wordpresscom)
 
 1. [Enter your blog information](#Enter-your-blog-information)
 
