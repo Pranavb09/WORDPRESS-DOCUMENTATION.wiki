@@ -5,7 +5,7 @@ You need to head over to the WordPress.com website to start your blogging journe
 
 1. [Signup on Wordpress.com](#Signup-on-Wordpress.com)
 
-1. [Enter your blog information.](#Enter-your-blog-information.)
+1. [Enter your blog information](#Enter-your-blog-information)
 
 1. [Choose an address for your blog](#Choose-an-address-for-your-blog)
 
